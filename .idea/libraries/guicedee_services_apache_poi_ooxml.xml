@@ -1,0 +1,29 @@
+<component name="libraryTable">
+  <library name="guicedee.services.apache.poi.ooxml" type="repository">
+    <properties maven-id="com.guicedee.services:apache-poi-ooxml:1.2.2.1" />
+    <CLASSES>
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/apache-poi-ooxml/1.2.2.1/apache-poi-ooxml-1.2.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/commons-compress/1.2.2.1/commons-compress-1.2.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/zstd-jni/1.2.2.1/zstd-jni-1.2.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/org/ow2/asm/asm/9.2/asm-9.2.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/org.apache.fop/1.2.2.1/org.apache.fop-1.2.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/commons-io/1.2.2.1/commons-io-1.2.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/jakarta.servlet-api/1.2.2.1/jakarta.servlet-api-1.2.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/commons-logging/1.2.2.1/commons-logging-1.2.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/commons-xmlbeans/1.2.2.1/commons-xmlbeans-1.2.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/log4j-core/1.2.2.1/log4j-core-1.2.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/slf4j/1.2.2.1/slf4j-1.2.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/apache-poi/1.2.2.1/apache-poi-1.2.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/commons-codec/1.2.2.1/commons-codec-1.2.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/commons-math3/1.2.2.1/commons-math3-1.2.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/commons-collections4/1.2.2.1/commons-collections4-1.2.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/jakarta.xml.bind-api/1.2.2.1/jakarta.xml.bind-api-1.2.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/jakarta.activation/1.2.2.1/jakarta.activation-1.2.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/org/codehaus/woodstox/stax2-api/4.2.1/stax2-api-4.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/org/jvnet/staxex/stax-ex/2.1.0-M1/stax-ex-2.1.0-M1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/guicedee/services/jakarta.validation-api/1.2.2.1/jakarta.validation-api-1.2.2.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
